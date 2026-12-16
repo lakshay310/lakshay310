@@ -83,6 +83,25 @@ AI-powered traffic intelligence command center that predicts congestion and deli
 
 <td width="50%" valign="top">
 
+### 🛡️ [ChurnGuard AI](https://github.com/lakshay310/Churn-Prediction-System)
+
+Enterprise telecom churn intelligence platform pairing calibrated ML prediction and feature explainability with an offline counterfactual retention engine.
+
+**Tech Stack**
+
+`React` `Node.js` `Express` `Python` `FastAPI` `Scikit-learn` `MongoDB`
+
+**Highlights**
+
+- 🤖 Calibrated ML churn scoring (0.8466 ROC-AUC)
+- 🎯 Offline counterfactual retention engine
+- 📊 Interactive dashboards & CSV batch scoring
+- 📱 Responsive dark-mode enterprise UI
+
+</td>
+
+<td width="50%" valign="top">
+
 ### ✈️ [VoyageAI](https://github.com/lakshay310/VoyageAI)
 
 Full-stack AI-powered travel planning platform that generates personalized day-by-day itineraries and manages bookings, expenses, and journals in real time.
