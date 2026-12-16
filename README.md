@@ -99,6 +99,8 @@ Enterprise telecom churn intelligence platform pairing calibrated ML prediction 
 - 📱 Responsive dark-mode enterprise UI
 
 </td>
+</tr>
+<tr>
 
 <td width="50%" valign="top">
 
@@ -117,11 +119,6 @@ Full-stack AI-powered travel planning platform that generates personalized day-b
 - 💰 Expense tracking & analytics
 - 🔔 Real-time notifications & interactive maps
 
-</td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
@@ -141,6 +138,8 @@ RESTful backend for patient and doctor management with appointment scheduling.
 - 📅 Appointment management
 
 </td>
+</tr>
+<tr>
 
 <td width="50%" valign="top">
 
@@ -160,10 +159,6 @@ Full-stack event management platform with role-based dashboards for Admins, Judg
 - 📊 Analytics
 
 </td>
-
-</tr>
-
-<tr>
 
 <td width="50%" valign="top">
 
